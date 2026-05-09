@@ -1,0 +1,23 @@
+{
+  "name": "querydoc",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "dev:desktop": "pnpm --filter desktop dev",
+    "dev:mobile": "pnpm --filter mobile start",
+    "dev:api": "pnpm --filter api start:dev",
+    "build:web": "pnpm --filter web build",
+    "build:desktop": "pnpm --filter desktop build"
+  },
+  "devDependencies": {
+		"@biomejs/biome": "2.4.9",
+		"@snowdrive/biome-config": "^1.1.0"
+	},
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "electron",
+      "esbuild"
+    ]
+  }
+}
